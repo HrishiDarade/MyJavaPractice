@@ -1,0 +1,72 @@
+Operators in java :
+           Operators are special symbols that perform specific operations on one, two, or three operands, and then return a result.
+           Operators classify into several categories:
+               Unary operators: require only one operand
+                Binary operators: require two operands
+                Ternary operators: require three operands
+
+Different types of operators in java:
+    1. Assignment operators  : =, +=, -=, *=, /=, %=, &=, ^=, |=, <<=, >>=, >>>=
+    2. Arithmetic operators  : +, -, *, /, %, ++, --
+    3. Relational operators : ==, !=, >, <, >=, <=
+    4. Logical operators     : &&, ||, !
+    5. Bitwise operators     : &, |, ^, ~, <<, >>, >>>
+    6. Ternary operators     : ? :
+    7. Shift operators       : <<, >>, >>>
+
+
+Basic description of each operator:
+
+    1. Assignment operators:
+        = : Assigns values from right side operands to left side operand
+        += : Adds right operand to the left operand and assign the result to left operand
+        -= : Subtracts right operand from the left operand and assign the result to left operand
+        *= : Multiplies right operand with the left operand and assign the result to left operand
+        /= : Divides left operand with the right operand and assign the result to left operand
+        %= : Takes modulus using two operands and assign the result to left operand
+        &= : Bitwise AND assignment operator
+        ^= : Bitwise exclusive OR and assignment operator
+        |= : Bitwise inclusive OR and assignment operator
+        <<= : Left shift and assignment operator
+        >>= : Right shift and assignment operator
+        >>>= : Unsigned right shift and assignment operator
+
+    2. Arithmetic operators:
+        + : Adds two operands
+        - : Subtracts second operand from the first operand
+        * : Multiplies both operands
+        / : Divides numerator by de-numerator
+        % : Modulus operator
+        ++ : Increment operator
+        -- : Decrement operator
+
+    3. Relational operators:
+        == : Checks if the values of two operands are equal or not, if yes then condition becomes true
+        != : Checks if the values of two operands are equal or not, if values are not equal then condition becomes true
+        > : Checks if the value of left operand is greater than the value of right operand, if yes then condition becomes true
+        < : Checks if the value of left operand is less than the value of right operand, if yes then condition becomes true
+        >= : Checks if the value of left operand is greater than or equal to the value of right operand, if yes then condition becomes true
+        <= : Checks if the value of left operand is less than or equal to the value of right operand, if yes then condition becomes true
+
+    4. Logical operators:
+        && : Called Logical AND operator. If both the operands are non-zero, then the condition becomes true
+        || : Called Logical OR Operator. If any of the two operands is non-zero, then the condition becomes true
+        ! : Called Logical NOT Operator. Use to reverses the logical state of its operand. If a condition is true, then Logical NOT operator will make false
+
+    5. Bitwise operators:
+        & : Binary AND Operator copies a bit to the result if it exists in both operands
+        | : Binary OR Operator copies a bit if it exists in either operand
+        ^ : Binary XOR Operator copies the bit if it is set in one operand but not both
+        ~ : Binary Ones Complement Operator is unary and has the effect of 'flipping' bits
+        << : Binary Left Shift Operator. The left operands value is moved left by the number of bits specified by the right operand
+        >> : Binary Right Shift Operator. The left operands value is moved right by the number of bits specified by the right operand
+        >>> : Shift right zero fill operator. The left operands value is moved right by the number of bits specified by the right operand and shifted values are filled up with zeros
+
+    6. Ternary operators:
+        ? : Conditional operator
+        : : Conditional operator
+
+    7. Shift operators:
+        << : Left shift operator
+        >> : Right shift operator
+        >>> : Unsigned right shift operator
